@@ -1,2 +1,1 @@
-Welcome to the kong-dashboard wiki!
-yang
+Welcome to the kong-dashboard wiki！nut
